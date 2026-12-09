@@ -1,28 +1,17 @@
+![Awesome Causal & Predictive AIOps Engine Banner](assets/banner.svg)
+
 # Awesome-Causal-Predictive-Aiops-Engine
 
-## Top Causal & Predictive AIOps Engine Tools Ecosystem
-
-
-
-
+## 🧠 Top Causal & Predictive AIOps Engine Tools Ecosystem
 
 <div align="center">
 
-
-
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub Forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+[![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Causal-Predictive-Aiops-Engine?style=social)](https://github.com/ishandutta2007/Awesome-Causal-Predictive-Aiops-Engine/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Causal-Predictive-Aiops-Engine?style=social)](https://github.com/ishandutta2007/Awesome-Causal-Predictive-Aiops-Engine/network/members)
+[![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -195,13 +184,20 @@ Every repository below is **sorted by live GitHub Stars count in descending orde
 
 ## 📈 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Causal-Predictive-Aiops-Engine&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Causal-Predictive-Aiops-Engine&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Causal-Predictive-Aiops-Engine&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Causal-Predictive-Aiops-Engine&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If this curated **Causal & Predictive AIOps Engine** directory helps your SRE, DevOps, or Platform Engineering team, please consider giving the repository a ⭐ on GitHub!
+Thank you for exploring **Awesome Causal & Predictive AIOps Engine**! 🙏
+
+If you find this curated directory helpful for your SRE, DevOps, or Platform Engineering workflows, please:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute your favorite tools
+- 📢 **Share** it with your engineering team and community
+
+☕ **Buy me a coffee / Sponsor:** [Support via GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
 
 ---
 
